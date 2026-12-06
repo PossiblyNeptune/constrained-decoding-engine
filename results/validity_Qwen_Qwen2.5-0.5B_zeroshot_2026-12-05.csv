@@ -1,0 +1,3 @@
+date,platform,python,cpu_count,cdengine,model,prompt,case,seeds,temperature,max_new_tokens,valid,valid_pct
+2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,zero-shot,unconstrained,8,1.0,48,0,0.0
+2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,zero-shot,constrained,8,1.0,48,8,100.0

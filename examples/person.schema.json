@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {"type": "string", "minLength": 1, "maxLength": 24},
+    "age": {"enum": [18, 25, 31, 40, 55, 70]},
+    "hobbies": {"type": "array", "items": {"type": "string", "maxLength": 16}, "minItems": 1, "maxItems": 3}
+  },
+  "required": ["name", "age", "hobbies"]
+}

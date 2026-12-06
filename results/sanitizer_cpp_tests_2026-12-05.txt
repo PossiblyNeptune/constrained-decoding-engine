@@ -1,0 +1,12 @@
+# C++ tests built with -DCD_SANITIZE=ON (ASan+UBSan), 2026-12-05, g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, Linux 6.8.0-149-generic
+## test_core
+all core tests passed
+exit=0
+## test_regex
+  minimize 10k-state chain: 0.27s
+  budget case rejected after 13.15s
+all regex tests passed
+exit=0
+## test_cfg
+OK
+exit=0

@@ -1,0 +1,30 @@
+== xgrammar: steps=108
+  step 3 after '{"name":"': only-ours=23 ['\\', ' \\', '\\\\', ':\\', '\\"', '\\/'] only-theirs=30 ['\x00', '\x01', '\x02', '\x03', '\x04', '\x05']
+  step 4 after '{"name":"Alice': only-ours=22 ['\\', ' \\', '\\\\', ':\\', '\\"', '\\/'] only-theirs=30 ['\x00', '\x01', '\x02', '\x03', '\x04', '\x05']
+  step 11 after 'me":"Alice","age":30,"email":"': only-ours=23 ['\\', ' \\', '\\\\', ':\\', '\\"', '\\/'] only-theirs=30 ['\x00', '\x01', '\x02', '\x03', '\x04', '\x05']
+  step 12 after 'e":"Alice","age":30,"email":"a': only-ours=23 ['\\', ' \\', '\\\\', ':\\', '\\"', '\\/'] only-theirs=30 ['\x00', '\x01', '\x02', '\x03', '\x04', '\x05']
+  step 13 after '":"Alice","age":30,"email":"a@': only-ours=23 ['\\', ' \\', '\\\\', ':\\', '\\"', '\\/'] only-theirs=30 ['\x00', '\x01', '\x02', '\x03', '\x04', '\x05']
+  step 14 after ':"Alice","age":30,"email":"a@b': only-ours=23 ['\\', ' \\', '\\\\', ':\\', '\\"', '\\/'] only-theirs=30 ['\x00', '\x01', '\x02', '\x03', '\x04', '\x05']
+  categories: {'ours_only_n>0/theirs_only_n>0': 39, 'ours_only_n>0': 1}
+== llguidance: steps=108
+  step 0 after '': only-ours=1 ['{'] only-theirs=0 []
+  step 1 after '{"': only-ours=3 ['n', 'na', 'nam'] only-theirs=0 []
+  step 3 after '{"name":"': only-ours=3 ['\x7f', '\\/', '\\/\\/'] only-theirs=0 []
+  step 4 after '{"name":"Alice': only-ours=3 ['\x7f', '\\/', '\\/\\/'] only-theirs=0 []
+  step 5 after '{"name":"Alice","': only-ours=2 ['a', 'ag'] only-theirs=0 []
+  step 11 after 'me":"Alice","age":30,"email":"': only-ours=3 ['\x7f', '\\/', '\\/\\/'] only-theirs=0 []
+  THEIRS-ONLY step 27 after 's":["x","yy"],"role":"admin","': 50025 ['!', '"', '#', '$', '%', '&', "'", '(']
+  THEIRS-ONLY step 28 after '","yy"],"role":"admin","active': 50020 ['!', '#', '$', '%', '&', "'", '(', ')']
+  THEIRS-ONLY step 30 after '],"role":"admin","active":true': 2 [',', ',"']
+  THEIRS-ONLY step 77 after 'o","c++","ml"],"role":"user","': 50025 ['!', '"', '#', '$', '%', '&', "'", '(']
+  THEIRS-ONLY step 78 after '+","ml"],"role":"user","active': 50020 ['!', '#', '$', '%', '&', "'", '(', ')']
+  THEIRS-ONLY step 80 after '],"role":"user","active":false': 2 [',', ',"']
+  categories: {'ours_only_n>0': 65, '/theirs_only_n>0': 6}
+== outlines-core: steps=108
+  step 3 after '{"name":"': only-ours=1 ['\x7f'] only-theirs=0 []
+  step 4 after '{"name":"Alice': only-ours=1 ['\x7f'] only-theirs=0 []
+  step 11 after 'me":"Alice","age":30,"email":"': only-ours=1 ['\x7f'] only-theirs=0 []
+  step 12 after 'e":"Alice","age":30,"email":"a': only-ours=1 ['\x7f'] only-theirs=0 []
+  step 13 after '":"Alice","age":30,"email":"a@': only-ours=1 ['\x7f'] only-theirs=0 []
+  step 14 after ':"Alice","age":30,"email":"a@b': only-ours=1 ['\x7f'] only-theirs=0 []
+  categories: {'ours_only_n>0': 39}

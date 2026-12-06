@@ -1,0 +1,16 @@
+{"seed": 0, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nText: John is 33 years-old and enjoys soccer and reading.Reacted\nJSON: {\"name"}
+{"seed": 0, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 1, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nText: Mark is the tallest person in the class.\nJSON: {\"name\":\"Mark\",\"height\":1"}
+{"seed": 1, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 2, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nText: Chris's favorite book is 'To Kill a Mockingbird'.\nJSON: {\"name\":\"Chris"}
+{"seed": 2, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 3, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nText: Genius is 65 and loves to paint and read.\nJSON: {\"name\":\"Genius"}
+{"seed": 3, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 4, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nText: Christina is 26 and prefers reading and painting.\nJSON: {\"name\":\"Christina\",\""}
+{"seed": 4, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 5, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nText: Mark is 37 and enjoys hiking, dancing, and watching movies.\nJSON: {\"name"}
+{"seed": 5, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 6, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 6, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}
+{"seed": 7, "case": "unconstrained", "valid": true, "text": " {\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}\nAgree\nEnumerate a list of tuples.\nText: Ch4, Py4E+!\n{\""}
+{"seed": 7, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"hiking\"]}"}

@@ -1,0 +1,4 @@
+model,case,runs,tokens,tokens_per_s,mask_share_pct,mask_us_per_token,complete_pct,date,platform,python,cpu_count,cdengine
+Qwen/Qwen2.5-0.5B,unconstrained,4,96,8.0,0.0,0,,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+Qwen/Qwen2.5-0.5B,date_regex,4,40,7.3,0.2,281.6,100.0,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+Qwen/Qwen2.5-0.5B,json_schema,4,86,7.9,0.4,504.7,100.0,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1

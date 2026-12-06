@@ -1,0 +1,8 @@
+# examples/hf_demo.py, Qwen/Qwen2.5-0.5B, person schema, greedy, 2026-12-05 (output captured verbatim; throughput of the first call includes warm-up)
+ automaton: 1053 states
+ constrained  : {"name":"Ana","age":31,"hobbies":["chess","hiking"]}
+ complete=True  20 tokens  2.8 tok/s  mask share 0.7%
+ unconstrained:  {"name":"Ana","age":31,"hobbies":["chess","hiking"]}
+ Text: John is 28 and enjoys painting and hiking.
+ JSON: {"name":"John","age":28,"hobbies":["paint
+ 48 tokens  5.0 tok/s

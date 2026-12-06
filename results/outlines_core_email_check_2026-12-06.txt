@@ -1,0 +1,12 @@
+'alice.smith@example.com': regex_fullmatch=True tokens=['al', 'ice', '.', 'smith', '@', 'example', '.', 'com'] first_refused=None
+'bob99@mail.co.uk': regex_fullmatch=True tokens=['b', 'ob', '99', '@', 'mail', '.', 'co', '.', 'uk'] first_refused=(7, '.')
+'x@y.io': regex_fullmatch=True tokens=['x', '@', 'y', '.', 'io'] first_refused=None
+'dev.team_1@corp.example.org': regex_fullmatch=True tokens=['dev', '.', 'team', '_', '1', '@', 'cor', 'p', '.', 'example', '.', 'org'] first_refused=(10, '.')
+
+minimal: pattern='a+@[a-z.]+\\.[a-z]+' regex_fullmatch=True tokens=['a', '@', 'b', '.', 'c', '.', 'dd']
+  step 0 'a' allowed=True
+  step 1 '@' allowed=True
+  step 2 'b' allowed=True
+  step 3 '.' allowed=True
+  step 4 'c' allowed=True
+  step 5 '.' allowed=False

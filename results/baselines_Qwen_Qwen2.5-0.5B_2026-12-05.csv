@@ -1,0 +1,16 @@
+library,version,grammar,tokens_per_pass,accept_failures,compile_ms,cold_us_per_token,first_use_ms,warm_us_per_token,mask_sets_equal_to_cdengine,date,platform,python,cpu_count,cdengine,tokenizer,vocab_size
+cdengine,0.0.1,digits,26,0,0.08,3.5,0.17,1.3,-,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+xgrammar,0.2.9,digits,26,0,0.43,8.2,0.65,2.9,26/26,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+llguidance,1.9.1,digits,26,0,3.03,18.3,3.5,10.2,26/26,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+cdengine,0.0.1,date,30,0,0.11,4.2,0.23,1.6,-,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+xgrammar,0.2.9,date,30,0,0.38,3.9,0.5,3.1,30/30,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+llguidance,1.9.1,date,30,0,2.79,106.2,5.97,13.9,30/30,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+cdengine,0.0.1,email,23,0,0.14,85.1,2.1,1.4,-,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+xgrammar,0.2.9,email,23,0,22.0,59.4,23.36,35.5,23/23,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+llguidance,1.9.1,email,23,0,2.92,295.0,9.71,278.3,23/23,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+cdengine,0.0.1,json_person,107,0,25.95,518.6,81.44,2.1,-,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+xgrammar,0.2.9,json_person,107,0,37.95,40.8,42.31,38.3,68/107,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+llguidance,1.9.1,json_person,107,0,2.51,592.0,65.85,576.6,39/107,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+cdengine,0.0.1,json_tree (recursive),126,0,5.47,3362.1,429.09,3.6,-,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+xgrammar,0.2.9,json_tree (recursive),126,0,38.81,16.1,40.85,13.7,125/126,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665
+llguidance,1.9.1,json_tree (recursive),126,0,1.97,34.9,6.37,28.3,60/126,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,Qwen/Qwen2.5-0.5B,151665

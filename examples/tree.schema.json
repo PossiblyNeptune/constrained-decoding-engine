@@ -1,0 +1,7 @@
+{
+  "$defs": {"node": {"type": "object", "properties": {
+      "label": {"type": "string", "maxLength": 12},
+      "children": {"type": "array", "items": {"$ref": "#/$defs/node"}, "maxItems": 3}},
+    "required": ["label", "children"]}},
+  "$ref": "#/$defs/node"
+}

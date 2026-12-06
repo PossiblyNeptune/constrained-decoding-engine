@@ -1,0 +1,30 @@
+# CI sketch. Not yet run on GitHub (nothing has been pushed); treat it as untested until a first run.
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build and install (extension + dev dependencies)
+        run: |
+          python -m pip install --upgrade pip
+          pip install ".[dev]"
+      - name: Python tests (tests needing a Hugging Face download skip themselves if offline)
+        run: pytest -q
+      - name: C++ tests under ASan/UBSan
+        run: |
+          pip install cmake ninja
+          cmake -S . -B build -G Ninja -DCD_BUILD_PYTHON=OFF -DCD_SANITIZE=ON
+          cmake --build build
+          ./build/test_core && ./build/test_regex && ./build/test_cfg

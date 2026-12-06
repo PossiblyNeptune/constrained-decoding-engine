@@ -1,0 +1,5 @@
+# bench_mask (SYNTHETIC vocabulary), Release, 2026-12-05, g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, Linux 6.8.0-149-generic, 4 vCPUs, shared VM
+synthetic vocab=100000 tokens
+[0-9]+       naive   1168.7 us | tree     64.1 us | flat     34.4 us
+[a-z0-9]+    naive   2023.7 us | tree  20317.4 us | flat   1559.7 us
+[a-z0-9 ]+   naive   1924.5 us | tree  21488.8 us | flat   1634.9 us

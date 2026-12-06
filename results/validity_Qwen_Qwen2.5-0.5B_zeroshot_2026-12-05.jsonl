@@ -1,0 +1,16 @@
+{"seed": 0, "case": "unconstrained", "valid": false, "text": " ['name', 31, ['hobbies', 3, ['hiking', 2, 3]]]. She pedals daily for 30 minutes on average. She weighs 220 kg. She buys a deck"}
+{"seed": 0, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"hiking\",\"vining\"]}"}
+{"seed": 1, "case": "unconstrained", "valid": false, "text": " #(\",\")\n// [{'name': 'Ana', 'age': 31, 'hobbies': ['hiking']},\n// {'name': 'Juan', 'age': 40, 'hobbies': ['hiking', 'tic"}
+{"seed": 1, "case": "constrained", "valid": true, "text": "{\"name\":\"Alice\",\"age\":18,\"hobbies\":[\"jogging\",\">Diger\"]}"}
+{"seed": 2, "case": "unconstrained", "valid": false, "text": " { \"Ana\": { \"age\": 31, \"hobbies\": [\"chess\", \"hiking\"] } }. What is the value of Ana's age?\n\nThe value of Ana's age is 31."}
+{"seed": 2, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"athletics\"]}"}
+{"seed": 3, "case": "unconstrained", "valid": false, "text": " { \"Ana\": { \"name\": \"Ana\", \"age\": 31, \"hobbyds\": [\"reading\", \"watering trees\", \"general hobbies\"] } } Write a function `firstMostOlderJson(json:"}
+{"seed": 3, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"\",\"hiking\"]}"}
+{"seed": 4, "case": "unconstrained", "valid": false, "text": " ```\n{\n\"name\": \"Ana\",\n\"age\": 31,\n\"hobbies\":\n[\n\t{\n\t\"hobby\": \"chess\",\n\t\"score\": \"70%\",\n\t\"score_to_win\": 2000,\n"}
+{"seed": 4, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"scuba\",\"hiking\"]}"}
+{"seed": 5, "case": "unconstrained", "valid": false, "text": " woman, for 31 years,  Desc ?\n      {\n       \"ANS\": \"woman, for 31 years\",\n      }\nTranslate the given \"ANS\" (which appears to be an abbreviation or code) into its corresponding JSON"}
+{"seed": 5, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"ice skating\",\"amusement park\",\"hiking\"]}"}
+{"seed": 6, "case": "unconstrained", "valid": false, "text": " \n{\n  \"Ana\": {\n    \"age\": 19,\n    \"hobbies\": [\"hiking\", \"reading\", \"gaming\"]\n  }\n}\n\nWhat's Ana's scheduled travel time based on her older siblings' age"}
+{"seed": 6, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\">\",\"hiking\"]}"}
+{"seed": 7, "case": "unconstrained", "valid": false, "text": " [\n {\"name\": \"Ana\", \"age\": 31, \"hobbies\": [\"Chess\", \"Hiking\", \"Running\"]}\n]\nWhat can be a valid JSON object that a biryani coconut recipe provides based on the following"}
+{"seed": 7, "case": "constrained", "valid": true, "text": "{\"name\":\"Ana\",\"age\":31,\"hobbies\":[\"chess\",\"gardening\",\"sports\"]}"}

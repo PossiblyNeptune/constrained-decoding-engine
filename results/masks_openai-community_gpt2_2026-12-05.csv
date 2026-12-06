@@ -1,0 +1,6 @@
+tokenizer,vocab_size,grammar,dfa_states,states_timed,compile_ms,naive_us,naive_p90_us,naive_max_us,tree_us,tree_p90_us,tree_max_us,trie_us,trie_p90_us,trie_max_us,cache_hit_us,trie_speedup_x,cache_mem_kib,date,platform,python,cpu_count,cdengine
+openai-community/gpt2,50257,digits,2,2,0.05,277.2,282.0,282.0,25.6,30.7,30.7,8.1,8.1,8.1,0.8,34.4,12.3,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+openai-community/gpt2,50257,date,11,11,0.07,268.9,286.0,326.8,2.1,17.2,34.5,3.8,8.1,8.2,0.8,70.8,67.5,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+openai-community/gpt2,50257,email,7,7,0.08,593.6,614.6,614.6,919.0,953.9,953.9,154.6,160.3,160.3,0.8,3.8,43.0,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+openai-community/gpt2,50257,json_person,751,200,22.57,252.7,424.8,1089.8,3.0,171.8,5065.2,3.3,33.2,873.9,0.8,76.9,1228.1,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+openai-community/gpt2,50257,json_person_ws,781,200,23.72,257.5,486.9,1098.4,3.0,166.6,5039.1,3.3,33.1,875.2,0.8,77.3,1228.1,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1

@@ -1,0 +1,5 @@
+date,platform,python,cpu_count,cdengine,width,method,median_us,p90_us,max_us,runs
+2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,50257,"np.where(allowed, logits, -inf)",233.3,256.8,392.4,400
+2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,50257,logits + cached additive array,13.5,14.0,60.0,400
+2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,151665,"np.where(allowed, logits, -inf)",755.4,779.5,1054.4,400
+2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1,151665,logits + cached additive array,35.4,40.4,97.6,400

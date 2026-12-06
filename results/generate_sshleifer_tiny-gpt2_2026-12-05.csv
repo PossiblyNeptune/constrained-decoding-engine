@@ -1,0 +1,4 @@
+model,case,runs,tokens,tokens_per_s,mask_share_pct,mask_us_per_token,complete_pct,date,platform,python,cpu_count,cdengine
+sshleifer/tiny-gpt2,unconstrained,40,1920,343.2,0.0,0,,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+sshleifer/tiny-gpt2,date_regex,40,248,292.4,1.8,63.3,100.0,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1
+sshleifer/tiny-gpt2,json_schema,40,953,325.9,2.1,63.3,100.0,2026-12-05,Linux-6.8.0-149-generic-x86_64-with-glibc2.35,3.10.12,4,0.0.1

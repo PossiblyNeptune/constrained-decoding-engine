@@ -1,0 +1,6 @@
+# examples/hf_demo.py --recursive, Qwen/Qwen2.5-0.5B, tree schema, greedy, 2026-12-05
+compiled to a context-free grammar (Earley matcher)
+constrained  : {"label":"src","children":[{"label":"app","children":[]},{"label":"lib","children":[{"label":"utils","children":[]},{"label":"tests","children":[]}]}]}
+complete=True  39 tokens  3.6 tok/s  mask share 4.5%
+unconstrained:  {"label":"src","children":[{"label":"app","children":[]},{"label":"lib","children":[{"label":"utils","children":[]},{"label":"tests","children":[]}]}]}
+39 tokens  3.8 tok/s

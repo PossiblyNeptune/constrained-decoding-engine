@@ -1,0 +1,22 @@
+[build-system]
+requires = ["scikit-build-core>=0.8", "pybind11>=2.11", "ninja"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "cdengine"
+version = "0.0.1"
+description = "Constrained decoding engine: C++ mask computation with Python bindings"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+llm = ["torch", "transformers", "tokenizers", "huggingface_hub"]
+dev = ["pytest", "regex", "jsonschema"]
+
+[tool.scikit-build]
+wheel.packages = ["python/cdengine"]
+cmake.define = { CD_BUILD_TESTS = "OFF" }
+cmake.args = ["-GNinja"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
